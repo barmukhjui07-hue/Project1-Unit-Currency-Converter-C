@@ -11,9 +11,11 @@ text
 1. Temperature conversion (Celsius to Fahrenheit)
 2. Currency conversion (INR to USD)
 3. Exit
+Eg- Enter your choice: 1
+Enter temperature in Celsius: 25
+Result: 77.00 F
 
 ## How to Compile and Run
-
 1. **Compile using GCC:**
    ```bash
    gcc unit_currency_converter.c -o converter
