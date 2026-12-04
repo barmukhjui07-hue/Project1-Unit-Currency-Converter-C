@@ -6,4 +6,8 @@ A lightweight, menu-driven command-line program written in C that converts tempe
 - **Currency Conversion:** Converts INR to USD using a static exchange rate (`1 USD = 85.0 INR`) with input validation against negative amounts.
 - **Interactive Menu:** Simple console prompts for selecting conversions or exiting.
 
+## How to Compile and Run
 
+1. **Compile using GCC:**
+   ```bash
+   gcc unit_currency_converter.c -o converter
